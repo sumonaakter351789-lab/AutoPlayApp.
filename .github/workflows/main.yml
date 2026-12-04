@@ -1,0 +1,18 @@
+AutoPlayApp/
+├── .github/workflows/build.yml
+├── .gitignore
+├── README.md
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── java/com/autoplay/app/
+        │   ├── MainActivity.kt
+        │   ├── FloatingService.kt
+        │   └── AutoPlayService.kt
+        └── res/
+            ├── values/strings.xml
+            └── xml/accessibility_config.xml
